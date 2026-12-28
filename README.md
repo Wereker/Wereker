@@ -4,7 +4,7 @@
 
 Разрабатываю серверную часть на Go: REST API, работу с PostgreSQL и взаимодействие сервисов. Есть 6 месяцев коммерческого опыта, сейчас развиваю проект **LogiTrack**.
 
-[![Telegram](https://img.shields.io/badge/Telegram-@bebr0chkaaa-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/bebrochkaa)
+[![Telegram](https://img.shields.io/badge/Telegram-@bebrochkaa-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/bebrochkaa)
 [![Email](https://img.shields.io/badge/Email-werkermatvey%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:werkermatvey@gmail.com)
 ![Location](https://img.shields.io/badge/Красноярск-Россия-17324D?style=flat-square&logo=googlemaps&logoColor=white)
 
